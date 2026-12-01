@@ -13,3 +13,10 @@ screenshots/
 # local source documents (resume, portfolio, estimates) and raw photos
 *.pdf1
 cc952689-*.jpeg
+
+# 커리어 컨설팅 산출물 (연봉 등 민감 정보) — 공개 저장소에 올리지 않음
+career-plan/
+
+# 사내 메일 저장본(Outlook .htm) — 동료 메일주소·사내 자료 포함, 공개 금지
+*.htm
+*.files/

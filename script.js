@@ -133,16 +133,16 @@ document.addEventListener('DOMContentLoaded', () => {
       'exp.emro.name': 'EMRO',
       'exp.emro.meta': '2024.09.30 ~ 현재 · Technical Consulting / 사업기획',
       'exp.emro.desc':
-        'SK·KT 등 대형 고객사의 기능·보안 요건 정의서 대응을 주도해 수주를 이끌었으며, 16개 주요 기업의 표준 공수 산정을 100% 기한 내(평균 3~5일) 회신해 프로젝트 수주 기반을 마련했습니다. 또한 글로벌 B2B SaaS 확장을 위한 SOC 2 Type 1·2 인증을 총괄하고 수립된 정책을 수주 경쟁력으로 연결했습니다.',
+        'SK·KT 등 대형 고객사의 기능·보안 요건 정의서 대응을 주도해 수주를 이끌었으며, 16개 주요 기업의 표준 공수 산정을 100% 기한 내(평균 3~5일) 회신해 프로젝트 수주 기반을 마련했습니다. 또한 글로벌 B2B SaaS 확장을 위한 SOC 2 Type 1·2 인증을 총괄(3개사 42명, 55개 통제 항목 구현)하고 수립된 정책을 수주 경쟁력으로 연결했습니다.',
       'exp.dplanex.meta': '2022.08.21 ~ 2024.09.26 · Business Developer / 사업기획',
       'exp.dplanex.desc':
-        '교보그룹 데이터 전문법인 설립 초기 멤버로 합류해 3개년 사업·매출 계획과 일 단위 진행매출 산정 프로세스를 제로 베이스에서 정립하고, 100% 데이터 기반 의사결정 체계로 전환했습니다. 그룹사 데이터 레이크 사업을 매출화하고 전사 컴플라이언스 체계를 구축했습니다.',
+        '교보그룹 데이터 전문법인 설립 초기 멤버로 합류해 3개년 사업·매출 계획과 일 단위 진행매출 산정 프로세스를 제로 베이스에서 정립하고, 100% 데이터 기반 의사결정 체계로 전환했습니다. 그룹사 데이터 레이크 사업을 매출화(매출 0원 → 연 약 60억 원 규모, 영업·매출 단독 담당)하고 전사 컴플라이언스 체계를 구축했습니다.',
       'exp.dts.meta': '2021.11.22 ~ 2022.08.20 · DX전략기획파트 / IT 전략기획',
       'exp.dts.desc':
         '전사 영업 실적관리 시스템(Salesforce) 도입과 대시보드 구축을 총괄해 분산된 업무를 데이터 기반 경영진 보고 체계로 통합했습니다. 모바일 커뮤니티 앱 구축 PM을 맡았고, 데이터 전문법인 설립 추진 지원과 그룹사 데이터 거버넌스 체계 수립에 참여했습니다.',
       'exp.douzone.meta': '2015.11.16 ~ 2021.11.11 · ERP구축부 PL/PM',
       'exp.douzone.desc':
-        '제조·바이오 등 20여 개 기업의 원가관리·프로젝트관리·구매관리 모듈 구축 PL/PM을 수행하며 AS-IS 분석, 화면·DB 설계, 실데이터 결산 안정화까지 풀사이클을 완수했습니다. 관리회계·표준원가관리·프로젝트관리 모듈의 표준 패키지화를 진행했습니다.',
+        '제조·바이오 등 20여 개 프로젝트의 원가관리·프로젝트관리·구매관리 모듈 구축 PM/PL을 수행하며 AS-IS 분석, 화면·DB 설계, 실데이터 결산 안정화까지 풀사이클을 완수하고 100% 기한 내 수금했습니다. 관리회계·표준원가관리·프로젝트관리 모듈의 표준 패키지화를 진행했습니다.',
       'projects.title': '수행 이력',
       'projects.sub': '거버넌스·내부통제, Tech 수주·공수 산정, ERP, PMO 경험이 녹아 있는 주요 수행 내역입니다.',
       'proj.soc.title': 'SOC 인증',
@@ -238,16 +238,16 @@ document.addEventListener('DOMContentLoaded', () => {
       'exp.emro.name': 'EMRO',
       'exp.emro.meta': '2024.09.30 – Present · Technical Consulting / Business Planning',
       'exp.emro.desc':
-        'Led responses to functional and security requirement specifications for large clients such as SK and KT, driving wins; returned standard effort estimates for 16 key companies, 100% on time (3–5 days on average), laying the groundwork for project wins. Also led SOC 2 Type 1·2 certification for global B2B SaaS expansion and turned the resulting policies into a competitive edge in bids.',
+        'Led responses to functional and security requirement specifications for large clients such as SK and KT, driving wins; returned standard effort estimates for 16 key companies, 100% on time (3–5 days on average), laying the groundwork for project wins. Also led SOC 2 Type 1·2 certification for global B2B SaaS expansion (42 people across 3 companies, 55 controls implemented) and turned the resulting policies into a competitive edge in bids.',
       'exp.dplanex.meta': '2022.08.21 – 2024.09.26 · Business Developer / Business Planning',
       'exp.dplanex.desc':
-        'Joined as a founding member of Kyobo Group\'s data company; built the 3-year business and revenue plan and the daily in-progress revenue process from zero, moving decision-making to 100% data-driven. Monetized the group data-lake business and built company-wide compliance.',
+        'Joined as a founding member of Kyobo Group\'s data company; built the 3-year business and revenue plan and the daily in-progress revenue process from zero, moving decision-making to 100% data-driven. Monetized the group data-lake business (from zero to about KRW 6 billion in annual revenue, owning sales and revenue alone) and built company-wide compliance.',
       'exp.dts.meta': '2021.11.22 – 2022.08.20 · DX Strategy Part / IT Strategy',
       'exp.dts.desc':
         'Led the rollout of a company-wide sales performance system (Salesforce) and dashboards, unifying scattered work into data-driven executive reporting. PM for a mobile community app; supported the launch of a data company and helped set up group-wide data governance.',
       'exp.douzone.meta': '2015.11.16 – 2021.11.11 · ERP Implementation Dept. PL/PM',
       'exp.douzone.desc':
-        'PL/PM for cost, project and purchasing module builds at 20+ companies in manufacturing, bio and more — full cycle from AS-IS analysis and screen/DB design to stabilizing closing on live data. Packaged the management accounting, standard costing and project management modules as standard products.',
+        'PM/PL for cost, project and purchasing module builds across 20+ projects in manufacturing, bio and more — full cycle from AS-IS analysis and screen/DB design to stabilizing closing on live data, with 100% on-time collection. Packaged the management accounting, standard costing and project management modules as standard products.',
       'projects.title': 'Project Highlights',
       'projects.sub':
         'Key engagements that capture my experience in governance/internal control, tech bids and effort estimation, ERP and PMO.',
@@ -739,7 +739,7 @@ document.addEventListener('DOMContentLoaded', () => {
         },
       },
       {
-        c: '삼성서울병원', ce: 'Samsung Medical Center', i: { ko: '의료', en: 'Healthcare' }, cat: ['arch', 'risk'],
+        c: '대형 병원', ce: 'Large hospital', i: { ko: '의료', en: 'Healthcare' }, cat: ['arch', 'risk'],
         core: { ko: '다자간 인프라 재구축 및 클라우드 이관', en: 'Multi-vendor rebuild and cloud migration' },
         pt: {
           ko: '6개 유관 수행사(OS·WEB·WAS·DB·리포팅) 간 WBS별 담당 주체 분리, Java 1.8 업그레이드와 메뉴 102개 전수 점검 기준 정량화, I/F 51종 이관, 선행 점검과 겹치는 통합테스트 공수 감축, "상세 파악 시 재산정" 조항으로 스코프 크리프 방어',
@@ -755,7 +755,7 @@ document.addEventListener('DOMContentLoaded', () => {
         },
       },
       {
-        c: '금융보안원', ce: 'Financial Security Institute', i: { ko: '금융 규제', en: 'Financial regulation' }, cat: ['domain'],
+        c: '금융 보안기관', ce: 'Financial security agency', i: { ko: '금융 규제', en: 'Financial regulation' }, cat: ['domain'],
         core: { ko: '제3자(수탁사) 보안관리·합동점검 시스템', en: 'Third-party (outsourcer) security management' },
         pt: {
           ko: '일반 구매가 아닌 금융규제 대응형으로, 계약 체결~종료 전 주기의 보안점검·자율점검 체계와 계약 전 리스크 식별·보안 요구사항 반영을 설계',
@@ -779,7 +779,7 @@ document.addEventListener('DOMContentLoaded', () => {
         },
       },
       {
-        c: 'SK렌터카', ce: 'SK Rent-a-car', i: { ko: '모빌리티', en: 'Mobility' }, cat: ['risk'],
+        c: '모빌리티사', ce: 'Mobility company', i: { ko: '모빌리티', en: 'Mobility' }, cat: ['risk'],
         core: { ko: '계열 분리(Carve-out) 분리개발 견적', en: 'Carve-out separation estimate' },
         pt: {
           ko: '그룹 통합 기간계에서 독립해야 하는 분리개발 스코프를 정의하고 R&R 경계를 설정',
@@ -811,7 +811,7 @@ document.addEventListener('DOMContentLoaded', () => {
         },
       },
       {
-        c: '아시아나', ce: 'Asiana', i: { ko: '항공', en: 'Aviation' }, cat: ['arch', 'risk'],
+        c: '항공사', ce: 'Airline', i: { ko: '항공', en: 'Aviation' }, cat: ['arch', 'risk'],
         core: { ko: '인프라·DBMS·프레임워크·I/F 아키텍처 전환', en: 'Infrastructure, DBMS, framework and I/F migration' },
         pt: {
           ko: 'MSSQL→PostgreSQL DB 객체 영향도, Spring 3.2→6·JDK 호환, ERP RFC→API 게이트웨이 I/F 31종 전환, 웹취약점 조치를 분리 산정하고 유관 수행사 간 R&R 경계를 견적서에 명시',
